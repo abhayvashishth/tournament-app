@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* CSS Variables for Theme */
+:root {
+  --color-bg-primary: #0a0a0a;
+  --color-bg-secondary: #1a1a1a;
+  --color-bg-card: #1e1e1e;
+  --color-purple: #7c3aed;
+  --color-purple-hover: #6d28d9;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+  --color-green-live: #22c55e;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Remove tap highlight on mobile for native feel */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth transitions globally */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
