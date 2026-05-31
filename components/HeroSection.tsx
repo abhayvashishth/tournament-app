@@ -1,4 +1,4 @@
-"useclient"
+"useclient";
 
 // Define explicit TypeScript types for our tournament items
 interface Tournament {

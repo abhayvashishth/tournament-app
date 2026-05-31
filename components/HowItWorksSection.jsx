@@ -1,4 +1,4 @@
-"useclient"
+"useclient";
 
 export default function HowItWorksSection() {
   const steps = [

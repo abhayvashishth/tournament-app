@@ -109,8 +109,18 @@ export default function BrowseByGame() {
               Join for ₹99
             </button>
           </div>
-
+          
         </div>
+        {/* View All Tournaments Button */}
+          <div className="text-center mt-10">
+            <a
+              href="/tournaments"
+              className="inline-block bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
+            >
+              View All Tournaments
+            </a>
+          </div>
+
       </div>
     </section>
   );
